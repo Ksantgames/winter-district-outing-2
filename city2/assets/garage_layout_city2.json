@@ -1,0 +1,451 @@
+{
+  "assets": [
+    "garage_city2_rooms.glb",
+    "garage_city2_fitout.glb"
+  ],
+  "reference_frame": "CooperativeGarage local transform, Y=0 finished floor",
+  "living_rect": {
+    "x": [
+      -7.598,
+      -2.67
+    ],
+    "z": [
+      -3.38,
+      3.72
+    ]
+  },
+  "portals": {
+    "toward_workshop": {
+      "x": -2.67,
+      "z": [
+        0.78,
+        2.68
+      ],
+      "height": 2.326
+    },
+    "toward_spawn": {
+      "z": 3.72,
+      "x": [
+        -5.29,
+        -3.91
+      ],
+      "height": 2.354
+    }
+  },
+  "solid_parts": [
+    {
+      "center": [
+        -2.67,
+        1.8155,
+        -2.899
+      ],
+      "size": [
+        0.168,
+        3.631,
+        0.9619999999999997
+      ],
+      "surface": "concrete"
+    },
+    {
+      "center": [
+        -2.67,
+        1.8155,
+        0.5635
+      ],
+      "size": [
+        0.168,
+        3.631,
+        0.43300000000000005
+      ],
+      "surface": "concrete"
+    },
+    {
+      "center": [
+        -2.67,
+        1.8155,
+        3.2
+      ],
+      "size": [
+        0.168,
+        3.631,
+        1.04
+      ],
+      "surface": "concrete"
+    },
+    {
+      "center": [
+        -2.67,
+        0.565,
+        -1.0355
+      ],
+      "size": [
+        0.168,
+        1.13,
+        2.765
+      ],
+      "surface": "concrete"
+    },
+    {
+      "center": [
+        -2.67,
+        3.0614999999999997,
+        -1.0355
+      ],
+      "size": [
+        0.168,
+        1.1389999999999998,
+        2.765
+      ],
+      "surface": "concrete"
+    },
+    {
+      "center": [
+        -2.67,
+        3.046,
+        1.73
+      ],
+      "size": [
+        0.173,
+        1.17,
+        1.9000000000000001
+      ],
+      "surface": "concrete"
+    },
+    {
+      "center": [
+        -6.444,
+        1.8155,
+        3.72
+      ],
+      "size": [
+        2.308,
+        3.631,
+        0.183
+      ],
+      "surface": "concrete"
+    },
+    {
+      "center": [
+        -3.29,
+        1.8155,
+        3.72
+      ],
+      "size": [
+        1.2400000000000002,
+        3.631,
+        0.183
+      ],
+      "surface": "concrete"
+    },
+    {
+      "center": [
+        -4.6,
+        3.043,
+        3.72
+      ],
+      "size": [
+        1.38,
+        1.1759999999999997,
+        0.183
+      ],
+      "surface": "concrete"
+    },
+    {
+      "center": [
+        -6.43,
+        0.914,
+        3.989
+      ],
+      "size": [
+        1.632,
+        0.09,
+        0.437
+      ],
+      "surface": "wood"
+    }
+  ],
+  "glazing": [
+    {
+      "mesh": "Glass_LivingPartition_1",
+      "center": [
+        -2.67,
+        1.817,
+        -1.9571666666666667
+      ],
+      "size": [
+        0.04,
+        1.261,
+        0.8386666666666668
+      ]
+    },
+    {
+      "mesh": "Glass_LivingPartition_2",
+      "center": [
+        -2.67,
+        1.817,
+        -1.0355
+      ],
+      "size": [
+        0.04,
+        1.261,
+        0.8386666666666668
+      ]
+    },
+    {
+      "mesh": "Glass_LivingPartition_3",
+      "center": [
+        -2.67,
+        1.817,
+        -0.11383333333333345
+      ],
+      "size": [
+        0.04,
+        1.261,
+        0.8386666666666668
+      ]
+    }
+  ],
+  "fixture_collision": [
+    {
+      "center": [
+        -3.275,
+        0.914,
+        -2.708
+      ],
+      "size": [
+        0.572,
+        1.829,
+        0.89
+      ],
+      "yaw": 0.0,
+      "surface": "metal"
+    },
+    {
+      "center": [
+        -7.04,
+        0.47,
+        -0.8
+      ],
+      "size": [
+        2.72,
+        0.92,
+        0.95
+      ],
+      "yaw": 1.5707963267948966,
+      "surface": "wood"
+    },
+    {
+      "center": [
+        -3.19,
+        0.42,
+        -0.84
+      ],
+      "size": [
+        1.35,
+        0.84,
+        0.64
+      ],
+      "yaw": -1.5707963267948966,
+      "surface": "wood"
+    },
+    {
+      "center": [
+        -5.66,
+        0.295,
+        -3.045
+      ],
+      "size": [
+        1.6,
+        0.59,
+        0.5
+      ],
+      "yaw": 0.0,
+      "surface": "wood"
+    },
+    {
+      "center": [
+        -4.217,
+        0.359,
+        -3.019
+      ],
+      "size": [
+        0.629,
+        0.718,
+        0.519
+      ],
+      "yaw": 0.0,
+      "surface": "wood"
+    },
+    {
+      "center": [
+        -6.48,
+        0.42,
+        2.23
+      ],
+      "size": [
+        1.5,
+        0.84,
+        0.8
+      ],
+      "yaw": 1.5707963267948966,
+      "surface": "wood"
+    },
+    {
+      "center": [
+        6.98,
+        0.53,
+        -1.39
+      ],
+      "size": [
+        0.9,
+        1.03,
+        3.54
+      ],
+      "yaw": 0.0,
+      "surface": "metal"
+    },
+    {
+      "center": [
+        6.69,
+        0.53,
+        6.51
+      ],
+      "size": [
+        0.69,
+        1.02,
+        1.04
+      ],
+      "yaw": 0.0,
+      "surface": "metal"
+    },
+    {
+      "center": [
+        5.71,
+        1.035,
+        9.52
+      ],
+      "size": [
+        2.5,
+        2.07,
+        0.9
+      ],
+      "yaw": 3.141592653589793,
+      "surface": "metal"
+    },
+    {
+      "center": [
+        5.51,
+        0.57,
+        7.63
+      ],
+      "size": [
+        1.04,
+        1.12,
+        0.69
+      ],
+      "yaw": 0.19,
+      "surface": "metal"
+    },
+    {
+      "center": [
+        1.59,
+        0.33,
+        9.44
+      ],
+      "size": [
+        0.78,
+        0.66,
+        0.8
+      ],
+      "yaw": 0.0,
+      "surface": "rubber"
+    },
+    {
+      "center": [
+        2.27,
+        0.37,
+        9.55
+      ],
+      "size": [
+        0.75,
+        0.74,
+        0.24
+      ],
+      "yaw": -0.09,
+      "surface": "rubber"
+    }
+  ],
+  "lights": [
+    {
+      "center": [
+        -6.391,
+        2.471,
+        4.096
+      ],
+      "color": "#ffe1b4",
+      "zone": "dispatch"
+    },
+    {
+      "center": [
+        -7.2,
+        1.22,
+        -2.65
+      ],
+      "color": "#ffba80",
+      "zone": "home_floor_lamp"
+    },
+    {
+      "center": [
+        -5.681,
+        2.425,
+        1.718
+      ],
+      "color": "#ffdaad",
+      "zone": "home_pendant"
+    },
+    {
+      "center": [
+        -3.59,
+        1.17,
+        -0.84
+      ],
+      "color": "#9abdb8",
+      "zone": "tv_spill"
+    },
+    {
+      "center": [
+        7.161,
+        2.596,
+        -1.391
+      ],
+      "color": "#d6dfd4",
+      "zone": "bench"
+    },
+    {
+      "center": [
+        5.758,
+        2.581,
+        9.722
+      ],
+      "color": "#ffdcac",
+      "zone": "storage"
+    }
+  ],
+  "board_interact": [
+    -6.358,
+    1.425,
+    4.095
+  ],
+  "tv_screen_node": "BroadcastGlass",
+  "service_mesh_prefixes_kept": [
+    "Workshop bench",
+    "Bench repair",
+    "Mechanic's swivel vise",
+    "Tool board",
+    "Parts rack",
+    "Tool chest",
+    "December wall calendar",
+    "Winter casings",
+    "Spare wheel"
+  ]
+}

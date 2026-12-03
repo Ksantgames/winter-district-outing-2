@@ -1,0 +1,9 @@
+Zombie Walker, Zombie Runner, Zombie Worker, Zombie Soldier and Zombie Brute
+by vinish.dev
+https://vinish.dev/free-3d-models/zombies
+
+Licensed under Creative Commons Attribution 4.0 International.
+https://creativecommons.org/licenses/by/4.0/
+
+Adapted for Зимний район. Meshes were decimated for crowds, arms were
+reposed and the models were linked to the existing gameplay animation rig.

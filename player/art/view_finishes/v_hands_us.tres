@@ -1,0 +1,14 @@
+[gd_resource type="ORMMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://player/art/view_finishes/v_hands_us_albedo.webp" id="1"]
+[ext_resource type="Texture2D" path="res://player/art/view_finishes/v_hands_us_normal.png" id="2"]
+[ext_resource type="Texture2D" path="res://player/art/view_finishes/v_hands_us_orm.png" id="3"]
+
+[resource]
+cull_mode = 2
+texture_filter = 5
+albedo_texture = ExtResource("1")
+normal_enabled = true
+normal_scale = 0.72
+normal_texture = ExtResource("2")
+orm_texture = ExtResource("3")

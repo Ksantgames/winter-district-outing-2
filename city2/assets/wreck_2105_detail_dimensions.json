@@ -1,0 +1,104 @@
+{
+  "file": "wreck_2105_detail.glb",
+  "front_axis": "-Z",
+  "pivot": "body center at ground level",
+  "width_m": 2.163,
+  "height_m": 1.49,
+  "depth_m": 4.194,
+  "visual_bounds_godot": {
+    "min": [
+      -1.307,
+      0.003,
+      -2.108
+    ],
+    "max": [
+      0.856,
+      1.493,
+      2.087
+    ]
+  },
+  "collider_parts": [
+    {
+      "center": [
+        0,
+        0.453,
+        0
+      ],
+      "size": [
+        1.62,
+        0.75,
+        4.14
+      ]
+    },
+    {
+      "center": [
+        0,
+        1.047,
+        0.25
+      ],
+      "size": [
+        1.26,
+        0.55,
+        1.64
+      ]
+    }
+  ],
+  "triangles": 24389,
+  "surfaces": 60,
+  "glass_nodes": [
+    "Glass_Door_Left_Front",
+    "Glass_Door_Left_Rear",
+    "Glass_Door_Right_Front",
+    "Glass_Door_Right_Rear",
+    "Glass_Rear",
+    "Glass_Windshield"
+  ],
+  "articulation_nodes": [
+    "Pivot_Door_Left_Front",
+    "Pivot_Door_Left_Rear",
+    "Pivot_Door_Right_Front",
+    "Pivot_Door_Right_Rear"
+  ],
+  "provenance": {
+    "model": "Original project geometry, new exterior and cabin based on local VAZ-2105 cross-sections.",
+    "reference": "https://expertvaz.ru/wp-content/uploads/lib/VAZ_2105.pdf"
+  },
+  "wheel_supports": [
+    {
+      "center": [
+        -0.6825,
+        0.278,
+        -1.422
+      ],
+      "radius": 0.2752,
+      "width": 0.174
+    },
+    {
+      "center": [
+        0.6825,
+        0.278,
+        -1.422
+      ],
+      "radius": 0.2752,
+      "width": 0.174
+    },
+    {
+      "center": [
+        -0.6605,
+        0.278,
+        1.002
+      ],
+      "radius": 0.2752,
+      "width": 0.174
+    },
+    {
+      "center": [
+        0.6605,
+        0.256,
+        1.002
+      ],
+      "radius": 0.252,
+      "width": 0.174
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+[
+  {
+    "file": "granite_spur.glb",
+    "width_m": 9.77,
+    "depth_m": 7.508,
+    "height_m": 2.807,
+    "minimum_y_m": -0.618,
+    "triangles": 1295,
+    "glass_nodes": []
+  },
+  {
+    "file": "granite_spur_b.glb",
+    "width_m": 8.861,
+    "depth_m": 5.267,
+    "height_m": 3.08,
+    "minimum_y_m": -0.589,
+    "triangles": 1291,
+    "glass_nodes": []
+  },
+  {
+    "file": "stop_shelter.glb",
+    "width_m": 4.899,
+    "depth_m": 1.963,
+    "height_m": 2.634,
+    "minimum_y_m": -0.021,
+    "triangles": 4274,
+    "glass_nodes": [
+      "Glass_Left",
+      "Glass_Right",
+      "Glass_Back_1",
+      "Glass_Back_2",
+      "Glass_Back_3"
+    ]
+  }
+]

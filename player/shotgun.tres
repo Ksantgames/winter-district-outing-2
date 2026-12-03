@@ -1,0 +1,24 @@
+[gd_resource type="Resource" format=3]
+
+[ext_resource type="Script" path="res://player/weapon_profile.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+display_name = "Помповый дробовик"
+mechanism = 1
+hip_position = Vector3(0.203, -0.145, -0.500)
+sight_position = Vector3(0, -0.009, -0.29)
+capacity = 5
+starting_loaded = 4
+starting_reserve = 14
+damage = 13.0
+pellets = 8
+spread_degrees = 2.5
+recoil_up_degrees = 8.8
+recoil_side_degrees = 1.4
+recoil_return = 2.9
+ads_speed = 6.8
+eject_time = 0.34
+feed_time = 0.34
+insert_time = 0.54
+rack_time = 0.55

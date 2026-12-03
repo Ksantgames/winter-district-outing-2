@@ -1,0 +1,11 @@
+[gd_resource type="Resource" format=3]
+
+[ext_resource type="Script" path="res://player/weapon_profile.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+display_name = "Пистолет"
+hip_position = Vector3(0.172, -0.102, -0.425)
+recoil_up_degrees = 5.7
+recoil_side_degrees = 1.05
+recoil_return = 3.03

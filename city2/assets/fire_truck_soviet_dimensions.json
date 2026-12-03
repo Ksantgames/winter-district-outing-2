@@ -1,0 +1,10 @@
+{
+  "file": "fire_truck_soviet.glb",
+  "width_m": 2.817,
+  "depth_m": 6.914,
+  "height_m": 2.89,
+  "front_axis": "-Z",
+  "glass_nodes": [
+    "Glass_Cab"
+  ]
+}

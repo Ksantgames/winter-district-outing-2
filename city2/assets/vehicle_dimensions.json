@@ -1,0 +1,114 @@
+[
+  {
+    "file": "wreck_2105.glb",
+    "width_m": 1.86,
+    "height_m": 1.54,
+    "depth_m": 4.22,
+    "glass_nodes": [
+      "Glass_Left_Front",
+      "Glass_Left_Rear",
+      "Glass_Left_Quarter",
+      "Glass_Right_Front",
+      "Glass_Right_Rear",
+      "Glass_Right_Quarter",
+      "Glass_Windshield",
+      "Glass_Rear"
+    ],
+    "opened_nodes": []
+  },
+  {
+    "file": "wreck_2106.glb",
+    "width_m": 1.86,
+    "height_m": 1.54,
+    "depth_m": 4.22,
+    "glass_nodes": [
+      "Glass_Left_Front.001",
+      "Glass_Left_Rear.001",
+      "Glass_Left_Quarter.001",
+      "Glass_Right_Front.001",
+      "Glass_Right_Rear.001",
+      "Glass_Right_Quarter.001",
+      "Glass_Windshield.001",
+      "Glass_Rear.001"
+    ],
+    "opened_nodes": []
+  },
+  {
+    "file": "wreck_2107.glb",
+    "width_m": 1.86,
+    "height_m": 1.54,
+    "depth_m": 4.22,
+    "glass_nodes": [
+      "Glass_Left_Rear.002",
+      "Glass_Left_Quarter.002",
+      "Glass_Right_Front.002",
+      "Glass_Right_Rear.002",
+      "Glass_Right_Quarter.002",
+      "Glass_Windshield.002",
+      "Glass_Rear.002",
+      "Glass_Door_Left"
+    ],
+    "opened_nodes": [
+      "Door_Left"
+    ]
+  },
+  {
+    "file": "wreck_samara.glb",
+    "width_m": 1.84,
+    "height_m": 1.494,
+    "depth_m": 4.2139999999999995,
+    "glass_nodes": [
+      "Glass_Left_1",
+      "Glass_Left_2",
+      "Glass_Left_3",
+      "Glass_Right_1",
+      "Glass_Right_2",
+      "Glass_Right_3",
+      "Glass_Windshield.003",
+      "Glass_Rear.003"
+    ],
+    "opened_nodes": []
+  },
+  {
+    "file": "wreck_niva.glb",
+    "width_m": 1.84,
+    "height_m": 1.7189999999999999,
+    "depth_m": 3.9139999999999997,
+    "glass_nodes": [
+      "Glass_Left_1.001",
+      "Glass_Left_2.001",
+      "Glass_Left_3.001",
+      "Glass_Right_1.001",
+      "Glass_Right_2.001",
+      "Glass_Right_3.001",
+      "Glass_Windshield.004",
+      "Glass_Rear.004"
+    ],
+    "opened_nodes": []
+  },
+  {
+    "file": "wreck_bus.glb",
+    "width_m": 2.7199999999999998,
+    "height_m": 3.122,
+    "depth_m": 10.96,
+    "glass_nodes": [
+      "Glass_Left_0",
+      "Glass_Left_1.002",
+      "Glass_Left_2.002",
+      "Glass_Left_3.002",
+      "Glass_Left_4",
+      "Glass_Left_5",
+      "Glass_Left_6",
+      "Glass_Right_0",
+      "Glass_Right_1.002",
+      "Glass_Right_2.002",
+      "Glass_Right_3.002",
+      "Glass_Right_4",
+      "Glass_Right_5",
+      "Glass_Right_6",
+      "Glass_Windshield.005",
+      "Glass_Rear.005"
+    ],
+    "opened_nodes": []
+  }
+]

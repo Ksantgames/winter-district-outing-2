@@ -1,0 +1,237 @@
+{
+  "fixtures": {
+    "shelf_1": {
+      "replacement": "shelf_1_reactive.glb",
+      "products": [
+        {
+          "sku": 4,
+          "asset": "sku_04.glb",
+          "position": [
+            0.43700000643730164,
+            1.0260000228881836,
+            -0.0698675811290741
+          ],
+          "yaw": 1.6070611874169842
+        },
+        {
+          "sku": 5,
+          "asset": "sku_05.glb",
+          "position": [
+            0.460999995470047,
+            1.0260000228881836,
+            -1.2919363975524902
+          ],
+          "yaw": 1.4593975728934754
+        },
+        {
+          "sku": 6,
+          "asset": "sku_06.glb",
+          "position": [
+            0.43700000643730164,
+            1.0260000228881836,
+            1.3985607624053955
+          ],
+          "yaw": 1.5296768233012714
+        }
+      ]
+    },
+    "shelf_3": {
+      "replacement": "shelf_3_reactive.glb",
+      "products": [
+        {
+          "sku": 1,
+          "asset": "sku_01.glb",
+          "position": [
+            0.43700000643730164,
+            0.20800000429153442,
+            -0.10763862729072571
+          ],
+          "yaw": 1.5278108746746626
+        },
+        {
+          "sku": 2,
+          "asset": "sku_02.glb",
+          "position": [
+            -0.43700000643730164,
+            0.6169999837875366,
+            -1.332119107246399
+          ],
+          "yaw": -1.5423695593676436
+        },
+        {
+          "sku": 3,
+          "asset": "sku_03.glb",
+          "position": [
+            0.4150000214576721,
+            0.6169999837875366,
+            1.4350624084472656
+          ],
+          "yaw": 1.6415261765816687
+        },
+        {
+          "sku": 7,
+          "asset": "sku_07.glb",
+          "position": [
+            0.43700000643730164,
+            0.6169999837875366,
+            -1.3580358028411865
+          ],
+          "yaw": 1.607005860544942
+        }
+      ]
+    },
+    "checkout": {
+      "replacement": "checkout_reactive.glb",
+      "products": [
+        {
+          "sku": 0,
+          "asset": "sku_00.glb",
+          "position": [
+            1.65,
+            0.907,
+            -0.83
+          ],
+          "yaw": 2.044021442552742
+        }
+      ]
+    }
+  },
+  "products": {
+    "0": {
+      "asset": "sku_00.glb",
+      "description": "slim can",
+      "dims": [
+        0.058,
+        0.1416,
+        0.058
+      ],
+      "center": [
+        0.0,
+        0.0708,
+        0.0
+      ],
+      "mass": 0.367,
+      "surface": "metal",
+      "shape": "cylinder"
+    },
+    "1": {
+      "asset": "sku_01.glb",
+      "description": "ribbed water",
+      "dims": [
+        0.087,
+        0.249,
+        0.087
+      ],
+      "center": [
+        0.0,
+        0.1245,
+        0.0
+      ],
+      "mass": 0.531,
+      "surface": "plastic",
+      "shape": "cylinder"
+    },
+    "2": {
+      "asset": "sku_02.glb",
+      "description": "tarragon glass",
+      "dims": [
+        0.073,
+        0.306,
+        0.073
+      ],
+      "center": [
+        0.0,
+        0.153,
+        0.0
+      ],
+      "mass": 0.484,
+      "surface": "glass",
+      "shape": "cylinder"
+    },
+    "3": {
+      "asset": "sku_03.glb",
+      "description": "juice carton",
+      "dims": [
+        0.09,
+        0.2025,
+        0.07403
+      ],
+      "center": [
+        0.0,
+        0.10125,
+        0.00351
+      ],
+      "mass": 1.019,
+      "surface": "cardboard",
+      "shape": "box"
+    },
+    "4": {
+      "asset": "sku_04.glb",
+      "description": "kraft pillow",
+      "dims": [
+        0.14444,
+        0.12234,
+        0.06206
+      ],
+      "center": [
+        0.00095,
+        0.0605,
+        -0.00164
+      ],
+      "mass": 0.145,
+      "surface": "cardboard",
+      "shape": "box"
+    },
+    "5": {
+      "asset": "sku_05.glb",
+      "description": "inflated chips",
+      "dims": [
+        0.14542,
+        0.22734,
+        0.08142
+      ],
+      "center": [
+        0.00049,
+        0.113,
+        0.0043
+      ],
+      "mass": 0.093,
+      "surface": "plastic",
+      "shape": "box"
+    },
+    "6": {
+      "asset": "sku_06.glb",
+      "description": "biscuit box",
+      "dims": [
+        0.168,
+        0.06695,
+        0.072
+      ],
+      "center": [
+        0.0,
+        0.03348,
+        0.0
+      ],
+      "mass": 0.256,
+      "surface": "cardboard",
+      "shape": "box"
+    },
+    "7": {
+      "asset": "sku_07.glb",
+      "description": "short berry glass",
+      "dims": [
+        0.089,
+        0.217,
+        0.089
+      ],
+      "center": [
+        0.0,
+        0.1085,
+        0.0
+      ],
+      "mass": 0.443,
+      "surface": "glass",
+      "shape": "cylinder"
+    }
+  }
+}

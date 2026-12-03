@@ -1,0 +1,19 @@
+[gd_resource type="ORMMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://relay/assets/relay_jacket_color.webp" id="1"]
+[ext_resource type="Texture2D" path="res://relay/assets/relay_jacket_normal.png" id="2"]
+[ext_resource type="Texture2D" path="res://relay/assets/relay_jacket_orm.jpg" id="3"]
+
+[resource]
+resource_name = "Work jacket, winter cotton and knitted cuff"
+cull_mode = 2
+texture_filter = 5
+albedo_texture = ExtResource("1")
+normal_enabled = true
+normal_scale = 1.12
+normal_texture = ExtResource("2")
+orm_texture = ExtResource("3")
+metallic_specular = 0.24
+rim_enabled = true
+rim = 0.29
+rim_tint = 0.65

@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <defs><radialGradient id="haze"><stop offset="0" stop-color="#e5e1d7" stop-opacity=".85"/><stop offset=".55" stop-color="#ddd9d2" stop-opacity=".38"/><stop offset="1" stop-color="#bdc5ca" stop-opacity="0"/></radialGradient></defs>
+  <ellipse cx="33" cy="33" rx="23" ry="21" fill="url(#haze)"/><ellipse cx="24" cy="39" rx="17" ry="15" fill="url(#haze)"/><ellipse cx="43" cy="23" rx="19" ry="15" fill="url(#haze)"/>
+</svg>

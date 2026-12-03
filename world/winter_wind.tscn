@@ -1,0 +1,30 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://world/winter_wind.gd" id="1"]
+[ext_resource type="Shader" path="res://world/blowing_snow.gdshader" id="2"]
+[ext_resource type="Texture2D" path="res://world/snow_crystal.svg" id="3"]
+[ext_resource type="Shader" path="res://world/snow_streak.gdshader" id="4"]
+
+[sub_resource type="ShaderMaterial" id="Motion"]
+shader = ExtResource("2")
+
+[sub_resource type="ShaderMaterial" id="Ice"]
+shader = ExtResource("4")
+shader_parameter/crystal_texture = ExtResource("3")
+
+[sub_resource type="QuadMesh" id="Flake"]
+material = SubResource("Ice")
+size = Vector2(1.0, 1.0)
+
+[node name="WinterWind" type="Node3D"]
+script = ExtResource("1")
+
+[node name="Flakes" type="GPUParticles3D" parent="."]
+cast_shadow = 0
+amount = 4800
+lifetime = 6.5
+preprocess = 3.0
+fixed_fps = 45
+visibility_aabb = AABB(-48, -8, -48, 96, 35, 96)
+process_material = SubResource("Motion")
+draw_pass_1 = SubResource("Flake")

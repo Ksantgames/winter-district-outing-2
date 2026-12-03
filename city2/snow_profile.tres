@@ -1,0 +1,7 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://city2/snow_profile.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+plowed_city_zones = PackedVector3Array(655, 767, 25, 690, 798, 17)

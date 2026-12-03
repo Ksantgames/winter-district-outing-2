@@ -1,0 +1,207 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://world/winter_car.gd" id="1"]
+[ext_resource type="PackedScene" path="res://world/art/driveable_estate.glb" id="2"]
+[ext_resource type="Texture2D" path="res://world/snow_crystal.svg" id="3"]
+[ext_resource type="Shader" path="res://world/headlamp_glint.gdshader" id="4"]
+[ext_resource type="PackedScene" path="res://world/art/driver_cockpit.glb" id="5"]
+
+[sub_resource type="ShaderMaterial" id="Glint"]
+shader = ExtResource("4")
+
+[sub_resource type="QuadMesh" id="LensHalo"]
+material = SubResource("Glint")
+size = Vector2(0.72, 0.55)
+
+[sub_resource type="PhysicsMaterial" id="Chassis"]
+friction = 0.32
+bounce = 0.08
+
+[sub_resource type="BoxShape3D" id="LowerBody"]
+size = Vector3(1.64, 0.53, 4.29)
+
+[sub_resource type="BoxShape3D" id="Cabin"]
+size = Vector3(1.36, 0.46, 1.86)
+
+[sub_resource type="BoxShape3D" id="ImpactShape"]
+size = Vector3(1.75, 0.74, 4.42)
+
+[sub_resource type="Curve" id="EngineTorque"]
+_data = [Vector2(0, 0.7), 0.0, 0.56, 0, 0, Vector2(0.14, 0.78), 0.68, 0.68, 0, 0, Vector2(0.28, 0.91), 0.62, 0.62, 0, 0, Vector2(0.484, 1), 0.0, 0.0, 0, 0, Vector2(0.645, 0.986), -0.16, -0.16, 0, 0, Vector2(0.839, 0.944), -0.63, -0.63, 0, 0, Vector2(0.94, 0.831), -1.48, -1.48, 0, 0, Vector2(1, 0.744), -1.37, 0.0, 0, 0]
+point_count = 8
+
+[sub_resource type="ParticleProcessMaterial" id="TirePowder"]
+direction = Vector3(0, 0.31, 1)
+spread = 28.0
+initial_velocity_min = 1.9
+initial_velocity_max = 5.0
+gravity = Vector3(0, -6.4, 0)
+scale_min = 0.27
+scale_max = 0.91
+
+[sub_resource type="StandardMaterial3D" id="TireGrain"]
+transparency = 1
+shading_mode = 0
+billboard_mode = 1
+albedo_color = Color(0.80, 0.87, 0.94, 0.58)
+albedo_texture = ExtResource("3")
+
+[sub_resource type="QuadMesh" id="TireGrainQuad"]
+material = SubResource("TireGrain")
+size = Vector2(0.19, 0.19)
+
+[node name="WinterCar" type="RigidBody3D"]
+collision_layer = 8
+collision_mask = 33
+mass = 1055.0
+max_contacts_reported = 8
+physics_material_override = SubResource("Chassis")
+center_of_mass_mode = 1
+continuous_cd = true
+can_sleep = false
+linear_damp_mode = 1
+linear_damp = 0.0
+angular_damp = 0.16
+script = ExtResource("1")
+steering_speed = 13.0
+countersteer_speed = 21.0
+steering_speed_decay = 0.11
+steering_slip_assist = 1.12
+countersteer_assist = 0.32
+steering_exponent = 1.05
+max_steering_angle = 0.69
+throttle_speed = 13.5
+traction_control_max_slip = 0.0
+braking_speed = 20.0
+front_brake_bias = 0.65
+brake_force_multiplier = 1.41
+stability_yaw_engage_angle = 0.075
+stability_yaw_strength = 2.8
+stability_yaw_ground_multiplier = 1.4
+coefficient_of_drag = 0.37
+frontal_area = 1.88
+max_torque = 125.1
+max_rpm = 6200.0
+idle_rpm = 850.0
+torque_curve = SubResource("EngineTorque")
+motor_drag = 0.0017
+motor_moment = 0.096
+clutch_out_rpm = 1360.0
+max_clutch_torque_ratio = 1.80
+gear_ratios = Array[float]([3.636, 1.95, 1.357, 0.941, 0.784])
+final_drive = 3.706
+reverse_ratio = 3.5
+shift_time = 0.155
+automatic_transmission = false
+gear_inertia = 0.012
+front_torque_split = 0.0
+rear_locking_differential_engage_torque = 300.0
+rear_torque_vectoring = 0.035
+vehicle_mass = 1055.0
+front_weight_distribution = 0.60
+center_of_gravity_height_offset = 0.10
+inertia_multiplier = 0.90
+front_spring_length = 0.22
+front_resting_ratio = 0.49
+front_damping_ratio = 0.49
+front_arb_ratio = 0.25
+front_toe = 0.001
+rear_spring_length = 0.21
+rear_resting_ratio = 0.49
+rear_damping_ratio = 0.48
+rear_arb_ratio = 0.19
+rear_toe = 0.001
+tire_stiffnesses = {"Snow": 0.50, "PackedSnow": 0.65, "Road": 0.95, "Ice": 0.32}
+coefficient_of_friction = {"Snow": 0.91, "PackedSnow": 1.03, "Road": 1.17, "Ice": 0.52}
+rolling_resistance = {"Snow": 1.8, "PackedSnow": 1.30, "Road": 0.88, "Ice": 0.69}
+lateral_grip_assist = {"Snow": 0.23, "PackedSnow": 0.16, "Road": 0.09, "Ice": 0.12}
+longitudinal_grip_ratio = {"Snow": 0.93, "PackedSnow": 0.94, "Road": 0.93, "Ice": 0.88}
+wheel_to_body_torque_multiplier = 0.15
+front_tire_radius = 0.288
+rear_tire_radius = 0.288
+front_tire_width = 175.0
+rear_tire_width = 175.0
+
+[node name="LowerBody" type="CollisionShape3D" parent="."]
+position = Vector3(0, 0.07, 0)
+shape = SubResource("LowerBody")
+
+[node name="Cabin" type="CollisionShape3D" parent="."]
+position = Vector3(0, 0.63, 0.13)
+shape = SubResource("Cabin")
+
+[node name="ImpactArea" type="Area3D" parent="."]
+collision_layer = 0
+collision_mask = 34
+monitorable = false
+
+[node name="Shape" type="CollisionShape3D" parent="ImpactArea"]
+position = Vector3(0, 0.17, 0)
+shape = SubResource("ImpactShape")
+
+[node name="Visual" parent="." instance=ExtResource("2")]
+
+[node name="Cockpit" parent="." instance=ExtResource("5")]
+
+[node name="CabinLight" type="OmniLight3D" parent="."]
+visible = false
+position = Vector3(-0.19, 0.64, -0.24)
+light_color = Color(0.68, 0.91, 0.81, 1)
+light_energy = 0.26
+light_volumetric_fog_energy = 0.0
+omni_range = 1.22
+
+[node name="DriverDoor" type="Marker3D" parent="."]
+position = Vector3(-1.04, 0.4, -0.58)
+
+[node name="DriverEye" type="Marker3D" parent="."]
+position = Vector3(-0.35, 0.735, 0.145)
+rotation = Vector3(-0.106, 0, 0)
+
+[node name="PowderLeft" type="GPUParticles3D" parent="."]
+cast_shadow = 0
+emitting = false
+amount = 40
+lifetime = 0.53
+fixed_fps = 30
+visibility_aabb = AABB(-5, -2, -6, 10, 6, 12)
+process_material = SubResource("TirePowder")
+draw_pass_1 = SubResource("TireGrainQuad")
+
+[node name="PowderRight" type="GPUParticles3D" parent="."]
+cast_shadow = 0
+emitting = false
+amount = 40
+lifetime = 0.53
+fixed_fps = 30
+visibility_aabb = AABB(-5, -2, -6, 10, 6, 12)
+process_material = SubResource("TirePowder")
+draw_pass_1 = SubResource("TireGrainQuad")
+
+[node name="Beams" type="Node3D" parent="."]
+
+[node name="Left" type="SpotLight3D" parent="Beams"]
+position = Vector3(-0.57, 0.13, -2.25)
+rotation_degrees = Vector3(-7, 1.5, 0)
+light_color = Color(1, 0.87, 0.70, 1)
+light_energy = 2.1
+spot_range = 34.0
+spot_angle = 28.0
+
+[node name="Right" type="SpotLight3D" parent="Beams"]
+position = Vector3(0.57, 0.13, -2.25)
+rotation_degrees = Vector3(-7, -1.5, 0)
+light_color = Color(1, 0.87, 0.70, 1)
+light_energy = 2.1
+spot_range = 34.0
+spot_angle = 28.0
+
+[node name="LensHalo" type="MeshInstance3D" parent="Beams/Left"]
+position = Vector3(0.024, -0.019, -0.009)
+cast_shadow = 0
+mesh = SubResource("LensHalo")
+
+[node name="LensHalo" type="MeshInstance3D" parent="Beams/Right"]
+position = Vector3(-0.024, -0.019, -0.009)
+cast_shadow = 0
+mesh = SubResource("LensHalo")

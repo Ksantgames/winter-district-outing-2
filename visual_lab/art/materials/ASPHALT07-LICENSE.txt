@@ -1,0 +1,6 @@
+Asphalt 07 by Charlotte Baglioni, distributed by Poly Haven under CC0.
+https://polyhaven.com/a/asphalt_07
+https://creativecommons.org/publicdomain/zero/1.0/
+
+The 1K diffuse and OpenGL normal maps are preserved. The RGB finish map
+combines displacement, roughness and ambient occlusion, in that order.

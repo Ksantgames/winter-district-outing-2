@@ -1,0 +1,102 @@
+{
+  "file": "wreck_niva_detail.glb",
+  "front_axis": "-Z",
+  "pivot": "body center at wheel contact height",
+  "width_m": 2.692,
+  "height_m": 1.637,
+  "depth_m": 3.808,
+  "visual_bounds_godot": {
+    "min": [
+      -0.961,
+      0.002,
+      -1.902
+    ],
+    "max": [
+      1.731,
+      1.639,
+      1.906
+    ]
+  },
+  "collider_parts": [
+    {
+      "center": [
+        0,
+        0.628,
+        0
+      ],
+      "size": [
+        1.68,
+        0.74,
+        3.72
+      ]
+    },
+    {
+      "center": [
+        0,
+        1.289,
+        0.371
+      ],
+      "size": [
+        1.402,
+        0.59,
+        2.174
+      ]
+    }
+  ],
+  "triangles": 27627,
+  "surfaces": 55,
+  "glass_nodes": [
+    "Glass_Door_Left",
+    "Glass_Door_Right",
+    "Glass_Hatch",
+    "Glass_Left_Quarter",
+    "Glass_Right_Quarter",
+    "Glass_Windshield"
+  ],
+  "articulation_nodes": [
+    "Pivot_Door_Left",
+    "Pivot_Door_Right"
+  ],
+  "provenance": {
+    "model": "Original project geometry using the existing fleet kit and packed garage PBR materials.",
+    "reference": "https://historicdb.fia.com/sites/default/files/car_attachment/1589598001/homologation_form_number_1039_group_t1.pdf"
+  },
+  "wheel_supports": [
+    {
+      "center": [
+        -0.715,
+        0.321,
+        -1.175
+      ],
+      "radius": 0.319,
+      "width": 0.208
+    },
+    {
+      "center": [
+        0.715,
+        0.303,
+        -1.175
+      ],
+      "radius": 0.301,
+      "width": 0.208
+    },
+    {
+      "center": [
+        -0.7,
+        0.321,
+        1.025
+      ],
+      "radius": 0.319,
+      "width": 0.208
+    },
+    {
+      "center": [
+        0.7,
+        0.321,
+        1.025
+      ],
+      "radius": 0.319,
+      "width": 0.208
+    }
+  ]
+}

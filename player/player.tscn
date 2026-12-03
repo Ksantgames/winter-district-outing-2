@@ -1,0 +1,34 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="Script" path="res://relay/relay_player.gd" id="1"]
+[ext_resource type="Script" path="res://player/source_weapon_model.gd" id="2"]
+[ext_resource type="Script" path="res://player/weapon_audio.gd" id="3"]
+
+[sub_resource type="CapsuleShape3D" id="Capsule"]
+radius = 0.31
+height = 1.72
+
+[node name="Player" type="CharacterBody3D" groups=["player"]]
+collision_layer = 4
+collision_mask = 3
+floor_snap_length = 0.25
+script = ExtResource("1")
+
+[node name="Body" type="CollisionShape3D" parent="."]
+position = Vector3(0, 0.86, 0)
+shape = SubResource("Capsule")
+
+[node name="Head" type="Node3D" parent="."]
+position = Vector3(0, 1.6, 0)
+
+[node name="Camera" type="Camera3D" parent="Head"]
+current = true
+fov = 70.0
+near = 0.025
+far = 420.0
+
+[node name="Weapon" type="Node3D" parent="Head"]
+script = ExtResource("2")
+
+[node name="Audio" type="Node" parent="."]
+script = ExtResource("3")

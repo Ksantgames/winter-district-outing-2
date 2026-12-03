@@ -1,0 +1,12 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="PackedScene" path="res://relay/assets/relay_pump_view.glb" id="1"]
+
+[node name="Pump" instance=ExtResource("1")]
+metadata/authored_grip = true
+
+[node name="Muzzle" type="Marker3D" parent="."]
+position = Vector3(0, -0.0375, -0.546)
+
+[node name="EjectionPort" type="Marker3D" parent="."]
+position = Vector3(0.023, -0.045, 0.056)

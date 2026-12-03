@@ -1,0 +1,104 @@
+{
+  "file": "wreck_burnt_detail.glb",
+  "front_axis": "-Z",
+  "pivot": "hull center at ground level",
+  "width_m": 3.012,
+  "height_m": 1.738,
+  "depth_m": 4.673,
+  "visual_bounds_godot": {
+    "min": [
+      -1.835,
+      0.0,
+      -2.337
+    ],
+    "max": [
+      1.177,
+      1.738,
+      2.337
+    ]
+  },
+  "triangles": 33372,
+  "collider_parts": [
+    {
+      "center": [
+        0.0,
+        0.53,
+        0.0
+      ],
+      "size": [
+        1.78,
+        0.74,
+        4.34
+      ]
+    },
+    {
+      "center": [
+        0.0,
+        1.16,
+        0.13
+      ],
+      "size": [
+        1.54,
+        0.58,
+        1.72
+      ]
+    }
+  ],
+  "glass_nodes": [
+    "Glass_fittings"
+  ],
+  "articulation_nodes": [
+    "bonnet",
+    "boot",
+    "door_FL",
+    "door_FR",
+    "door_RL",
+    "door_RR",
+    "wrecked-sedan"
+  ],
+  "provenance": {
+    "label": "Burnt-Out Sedan",
+    "author": "Tevy",
+    "license": "CC0-1.0",
+    "source_url": "https://tevy.dev/models/wrecked-sedan",
+    "project_source": "art/city2_vehicle_sources/tevy_burnt_sedan.glb"
+  },
+  "wheel_supports": [
+    {
+      "center": [
+        -0.784,
+        0.271,
+        -1.429
+      ],
+      "radius": 0.2667,
+      "width": 0.24
+    },
+    {
+      "center": [
+        0.751,
+        0.263,
+        -1.426
+      ],
+      "radius": 0.257,
+      "width": 0.24
+    },
+    {
+      "center": [
+        -0.783,
+        0.271,
+        1.223
+      ],
+      "radius": 0.271,
+      "width": 0.24
+    },
+    {
+      "center": [
+        0.763,
+        0.268,
+        1.215
+      ],
+      "radius": 0.2666,
+      "width": 0.24
+    }
+  ]
+}

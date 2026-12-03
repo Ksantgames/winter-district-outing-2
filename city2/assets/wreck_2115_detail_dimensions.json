@@ -1,0 +1,110 @@
+{
+  "file": "wreck_2115_detail.glb",
+  "front_axis": "-Z",
+  "pivot": "hull center at ground level",
+  "width_m": 2.348,
+  "height_m": 1.416,
+  "depth_m": 4.324,
+  "visual_bounds_godot": {
+    "min": [
+      -1.417,
+      0.0,
+      -2.162
+    ],
+    "max": [
+      0.931,
+      1.416,
+      2.162
+    ]
+  },
+  "triangles": 54284,
+  "surfaces": 52,
+  "collider_parts": [
+    {
+      "center": [
+        0.0,
+        0.45,
+        0.012
+      ],
+      "size": [
+        1.66,
+        0.72,
+        4.18
+      ]
+    },
+    {
+      "center": [
+        0.0,
+        0.99,
+        0.27
+      ],
+      "size": [
+        1.43,
+        0.56,
+        1.67
+      ]
+    }
+  ],
+  "glass_nodes": [
+    "Glass_DriverDoor",
+    "Glass_LeftQuarter",
+    "Glass_PassengerDoor",
+    "Glass_RearLeftDoor",
+    "Glass_RearRightDoor",
+    "Glass_RearScreen",
+    "Glass_RightQuarter",
+    "Glass_Windscreen"
+  ],
+  "articulation_nodes": [
+    "pivot_panel_fl",
+    "pivot_panel_fr",
+    "pivot_panel_rl",
+    "pivot_panel_rr",
+    "pivot_panel_trunk"
+  ],
+  "provenance": {
+    "label": "VAZ-2115 damaged variant",
+    "author": "Quwevar",
+    "license": "Redistribution license unverified",
+    "source_url": "https://www.worldofmods.com/beamng/cars/106684-lada-samara-2115-2000.html",
+    "project_source": "source_port/art/quwevar_2115.glb"
+  },
+  "wheel_supports": [
+    {
+      "center": [
+        -0.6786,
+        0.2824,
+        -1.2904
+      ],
+      "radius": 0.2824,
+      "width": 0.186
+    },
+    {
+      "center": [
+        0.6781,
+        0.2824,
+        -1.2904
+      ],
+      "radius": 0.2824,
+      "width": 0.186
+    },
+    {
+      "center": [
+        -0.6937,
+        0.2824,
+        1.1587
+      ],
+      "radius": 0.2824,
+      "width": 0.186
+    },
+    {
+      "center": [
+        0.6931,
+        0.2824,
+        1.1587
+      ],
+      "radius": 0.2824,
+      "width": 0.186
+    }
+  ]
+}
